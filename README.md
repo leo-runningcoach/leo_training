@@ -5,7 +5,7 @@
 <h1 align="center">Coach Leo — AI Running Coach</h1>
 
 <p align="center">
-  <strong>An AI running coach that connects to your Strava data, builds plans from your real history, and adapts daily based on how you actually feel.</strong><br/>
+  <strong>An AI running coach that connects to your Strava, Suunto, or Polar data, builds plans from your real history, and adapts daily based on how you actually feel.</strong><br/>
   Available on iOS, Android, on the web, on Telegram, and as an MCP server for ChatGPT, Claude, and Mistral. Every recommendation draws from 200+ peer-reviewed sports science papers.
 </p>
 
@@ -36,7 +36,7 @@ Leo is not a chatbot that generates generic plans from what you type. He deduces
 ## What makes Leo different
 
 ### Data-first coaching
-Leo never asks "what's your weekly mileage?" — he already knows. Your activities sync every 30 minutes. When you open a conversation, Leo has already analyzed your last 10 activities, your training load, your acute-to-chronic workload ratio (ACWR), and your weekly patterns.
+Leo never asks "what's your weekly mileage?" — he already knows. Strava activities arrive in real time via webhooks, within seconds of your watch syncing. When you open a conversation, Leo has already analyzed your last 10 activities, your training load, your acute-to-chronic workload ratio (ACWR), and your weekly patterns.
 
 ### Plans built from YOUR actual paces
 Leo derives your easy, tempo, interval, and long-run paces from 8 weeks of real training data. No generic templates. Your Zone 2 pace comes from YOUR heart rate and pace distributions.
@@ -81,13 +81,14 @@ Cycling, swimming, hiking, skiing — each session gets a specific role: recover
 
 ## Connect your data
 
-Coach Leo is built to reduce single-source dependence. Strava is the primary connection today; more sources are rolling out from one unified hub at [coachleo.ai/connect](https://coachleo.ai/connect).
+Coach Leo is built to reduce single-source dependence. All sources connect from one unified hub at [coachleo.ai/connect](https://coachleo.ai/connect).
 
 | Source | Status | What it does |
 |--------|--------|--------------|
-| **Strava** | Live | Primary, read-only sync of all activities every 30 minutes. |
-| **Suunto** | Beta | Read your watch activities — and push structured sessions back to the watch via SuuntoPlus Guides. |
-| **Apple Health / Health Connect** | Beta | Import workouts via the upcoming native iOS and Android apps to complement Strava. |
+| **Strava** | Live | Primary, read-only sync — activities arrive in real time via webhooks. |
+| **Suunto** | Live | Read your watch activities — and push structured sessions back to the watch via SuuntoPlus Guides. |
+| **Polar** | Live | Read your activities via Polar AccessLink (read-only). |
+| **Apple Health / Health Connect** | Live | Import workout history through the native iOS and Android apps to complement your main source. |
 | **Garmin · Coros · .fit** | Coming soon | More watch ecosystems and file import. |
 
 ---
@@ -99,7 +100,7 @@ Coach Leo is built to reduce single-source dependence. Strava is the primary con
 | **Web app** | Full chat interface with training dashboard, character visualization, race countdown, and performance metrics at [coachleo.ai](https://coachleo.ai) |
 | **Telegram** | Message Leo directly for quick coaching on the go. Same memory, same tools, same coach. |
 | **ChatGPT, Claude, Mistral** | Connect Leo as an MCP server. Your favorite AI assistant becomes your running coach with full access to your data. |
-| **iOS & Android** | Native apps — device health import and push notifications. |
+| **iOS & Android** | Native apps on the [App Store](https://apps.apple.com/fr/app/coach-leo/id6776711556) and [Google Play](https://play.google.com/store/apps/details?id=ai.coachleo.app) — device health import and push notifications. |
 
 ---
 
@@ -216,8 +217,8 @@ Full OAuth 2.1 implementation:
 
 ## Links
 
-- [iOS]([https://coachleo.ai](https://apps.apple.com/fr/app/coach-leo/id6776711556))
-- [Android]([https://coachleo.ai](https://play.google.com/store/apps/details?id=ai.coachleo.app&pcampaignid=web_share))
+- [iOS — App Store](https://apps.apple.com/fr/app/coach-leo/id6776711556)
+- [Android — Google Play](https://play.google.com/store/apps/details?id=ai.coachleo.app)
 - [Website](https://coachleo.ai)
 - [About](https://coachleo.ai/en/about)
 - [Lab — free running science Q&A](https://coachleo.ai/lab)
