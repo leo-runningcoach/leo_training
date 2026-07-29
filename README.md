@@ -206,7 +206,7 @@ Full OAuth 2.1 implementation:
 
 ## Privacy & data
 
-- Hosted in **Germany** (Hetzner, EU)
+- Hosted in **Finland** (Hetzner, EU)
 - HTTPS/TLS encryption
 - Strava data is **read-only**
 - Strict user data isolation
