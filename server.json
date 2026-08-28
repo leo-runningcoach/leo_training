@@ -1,8 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.leo-runningcoach/coachleo",
+  "title": "Coach Leo",
   "description": "AI running coach that reads your real training from Strava, Suunto, Polar, Apple Health or Health Connect, remembers every conversation, and adapts your plan to how you actually feel.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://coachleo.ai",
   "repository": {
     "url": "https://github.com/leo-runningcoach/coachleo",
