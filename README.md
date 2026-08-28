@@ -5,8 +5,8 @@
 <h1 align="center">Coach Leo — AI Running Coach</h1>
 
 <p align="center">
-  <strong>An AI running coach that connects to your Strava, Suunto, or Polar data, builds plans from your real history, and adapts daily based on how you actually feel.</strong><br/>
-  Available on iOS, Android, on the web, on Telegram, and as an MCP server for ChatGPT, Claude, and Mistral. Every recommendation draws from 200+ peer-reviewed sports science papers.
+  <strong>An AI running coach that reads your real training from Strava, Suunto, Polar, Apple Health or Health Connect, builds plans from your actual history, and adapts daily to how you actually feel.</strong><br/>
+  Available on iOS, Android, on the web, on Telegram, and as an MCP server for ChatGPT, Claude, and Mistral. Every recommendation draws from 250+ peer-reviewed sports science papers across 13 research domains.
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 ## What is Coach Leo?
 
-Coach Leo is a full AI running coach application at [coachleo.ai](https://coachleo.ai). It connects to your Strava account, reads your real training history (pace, heart rate, elevation, cadence), and uses specialized coaching tools to make decisions — like a real coach with access to your training diary.
+Coach Leo is a full AI running coach application at [coachleo.ai](https://coachleo.ai). It connects directly to Strava, Suunto or Polar — or imports from Apple Health on iOS and Health Connect on Android — reads your real training history (pace, heart rate, elevation, cadence), and uses specialized coaching tools to make decisions, like a real coach with access to your training diary.
 
 Leo is not a chatbot that generates generic plans from what you type. He deduces your training patterns from your data, derives your actual paces from 8 weeks of history, and adapts your plan daily through conversation.
 
@@ -63,7 +63,7 @@ Leo continuously estimates your race times across distances from training data a
 Evidence-based race fueling adapted to your weight, duration, elevation, and gut tolerance. IOC/ISSN guidelines. Recovery nutrition timing and carb periodization. Per-session nutrition plans included.
 
 ### Open scientific knowledge base
-200+ peer-reviewed papers across 12 categories (training methods, physiology, running form and biomechanics, injury prevention, nutrition, recovery, sleep, strength training, mental performance, race strategy, environmental factors, and trail-specific training) with hybrid semantic search (BM25 + pgvector). Try it free, no account, at [coachleo.ai/lab](https://coachleo.ai/lab) — ask any running science question and get strictly cited answers.
+250+ peer-reviewed papers across 13 categories (training methods, physiology, running form and biomechanics, injury prevention, nutrition, recovery, sleep, strength training, mental performance, race strategy, environmental factors, and trail-specific training) with hybrid semantic search (BM25 + pgvector). Try it free, no account, at [coachleo.ai/lab](https://coachleo.ai/lab) — ask any running science question and get strictly cited answers.
 
 ### Persistent coaching memory
 Leo searches past history before advising. He references specific conversations: "Last week you reported calf tightness and your ACWR was 1.4 — volume is up 30%, let's be cautious." After 3 months, Leo has a coaching dossier no new app can replicate.
@@ -171,7 +171,7 @@ Coach Leo also works as a **hosted remote MCP server** — no installation requi
 | `shoes` | Track shoe collection, wear inspections across 6 zones, mileage stats, and retirement. |
 | `race` | Full race lifecycle: discovery via web search, registration, preparation, results, post-race analysis. |
 | `race_performance` | Race-time estimates and VO2max across distances from training data — trail-adjusted, tracked over time. |
-| `knowledge` | Hybrid semantic + full-text search across 200+ peer-reviewed papers. |
+| `knowledge` | Hybrid semantic + full-text search across 250+ peer-reviewed papers. |
 | `memory` | Persistent memory across sessions. Logs decisions, prevents contradictory advice. |
 | `get_skill_workflow` | Loads a predefined coaching workflow that chains tools for a complex scenario. |
 
