@@ -1,95 +1,106 @@
 <p align="center">
-  <img src="https://coachleo.ai/icon.png" alt="Coach Leo" width="120" />
+  <img src="https://leotraining.app/icon.png" alt="Leo Training" width="120" />
 </p>
 
-<h1 align="center">Coach Leo — AI Running Coach</h1>
+<h1 align="center">Leo Training</h1>
 
 <p align="center">
-  <strong>An AI running coach that reads your real training from Strava, Suunto, Polar, Apple Health or Health Connect, builds plans from your actual history, and adapts daily to how you actually feel.</strong><br/>
-  Available on iOS, Android, on the web, on Telegram, and as an MCP server for ChatGPT, Claude, and Mistral. Every recommendation draws from 250+ peer-reviewed sports science papers across 13 research domains.
+  <strong>Leo, your coach for running, trail and triathlon. He reads your real training from Strava, Suunto, Polar, COROS, Garmin, Apple Health or Health Connect, builds your plan from what you actually ran, and adapts it every day to how you actually feel.</strong><br/>
+  On iOS, Android, the web and Telegram, and inside ChatGPT, Claude and Mistral through MCP. Every recommendation is grounded in a knowledge base of 425 sports-science documents graded by level of evidence, across 14 domains.
 </p>
 
 <p align="center">
-  <a href="https://coachleo.ai">Try it free</a> ·
-  <a href="https://coachleo.ai/en/about">About</a> ·
-  <a href="https://coachleo.ai/lab">Lab (free science Q&A)</a> ·
-  <a href="https://coachleo.ai/en/docs">MCP Documentation</a> ·
+  <a href="https://leotraining.app">Website</a> ·
+  <a href="https://leotraining.app/about">About</a> ·
+  <a href="https://leotraining.app/lab">Lab (free science Q&A)</a> ·
+  <a href="https://leotraining.app/docs">MCP documentation</a> ·
   <a href="https://smithery.ai/servers/coachleo/running-coach">Smithery</a>
 </p>
 
+> **Coach Leo is now Leo Training** (since 9 October 2026): same product, same team, same accounts. Leo is still the name of the coach. `coachleo.ai` and `mcp.coachleo.ai` keep working during the transition, but new integrations should use `leotraining.app` and `mcp.leotraining.app`.
+
 ---
 
-## What is Coach Leo?
+## What is Leo Training?
 
-Coach Leo is a full AI running coach application at [coachleo.ai](https://coachleo.ai). It connects directly to Strava, Suunto or Polar — or imports from Apple Health on iOS and Health Connect on Android — reads your real training history (pace, heart rate, elevation, cadence), and uses specialized coaching tools to make decisions, like a real coach with access to your training diary.
+Leo Training is a full coaching application at [leotraining.app](https://leotraining.app). It connects to your training data, reads your real history (pace, heart rate, elevation, cadence) and uses specialized coaching tools to make decisions, like a coach who has your training diary open in front of them.
 
-Leo is not a chatbot that generates generic plans from what you type. He deduces your training patterns from your data, derives your actual paces from 8 weeks of history, and adapts your plan daily through conversation.
+Leo is not a chatbot that writes a generic plan from what you type. He deduces your patterns from your data, recalculates your paces every day from your real runs, and adapts the plan through conversation.
 
 ### How to get started
 
-1. Create an account at [coachleo.ai](https://coachleo.ai) or download the application — email, Google, or Sign in with Apple
-2. Connect your Strava account (read-only)
-3. Start chatting — Leo already knows your training
+1. Create an account at [leotraining.app](https://leotraining.app) or download the app — email, Google, or Sign in with Apple
+2. Connect a training source (Strava, Suunto, Polar, COROS, Garmin, Apple Health or Health Connect)
+3. Talk to Leo — he already knows your training, and drafts the skeleton of your plan from your real runs before you enter a card
 
 ---
 
 ## What makes Leo different
 
-### Data-first coaching
-Leo never asks "what's your weekly mileage?" — he already knows. Strava activities arrive in real time via webhooks, within seconds of your watch syncing. When you open a conversation, Leo has already analyzed your last 10 activities, your training load, your acute-to-chronic workload ratio (ACWR), and your weekly patterns.
+### Data first
+Leo never asks "what's your weekly mileage?" — he already knows. Strava activities arrive in real time via webhooks; the other sources sync automatically. When you open a conversation, Leo has already read your recent activities, your weekly volume and its trend, your rest days, your plan adherence and your target race.
 
-### Plans built from YOUR actual paces
-Leo derives your easy, tempo, interval, and long-run paces from 8 weeks of real training data. No generic templates. Your Zone 2 pace comes from YOUR heart rate and pace distributions.
+### Paces from your real runs, updated every day
+Easy, tempo, interval and long-run paces are derived from your recent training and recalculated every day — no generic templates, no frozen numbers. Your Zone 2 comes from your own heart-rate and pace distributions.
 
 ### Plans that fit your life
-Hard constraints are enforced, not just preferences. "I can only run Tuesday, Thursday, and Sunday", "maximum 40km per week", "no intervals" — Leo respects these in every plan. When your schedule changes, Leo restructures through conversation while keeping it coherent with your race goal.
+Hard constraints are enforced, not just noted: "I can only run Tuesday, Thursday and Sunday", "40 km a week maximum", "no intervals". When your schedule changes, Leo restructures the plan through conversation while keeping it coherent with your race.
 
 ### Readiness by feel, not by sensor
-Fatigue and readiness are read from how you actually feel, through conversation and a one-tap effort log — not from HRV straps or sleep wearables. A short check-in is enough for Leo to adjust today's session.
+Fatigue and readiness come from how you actually feel — a short check-in and a one-tap effort log — not from HRV straps or sleep rings. Most overtraining is invisible to sensors and obvious in a 30-second conversation.
 
-### Multi-indicator overtraining prevention
-Leo never relies on a single metric. He cross-references ACWR trends, volume increase speed, rest days, subjective fatigue, recurring body signal patterns, and plan adherence. Response is graduated: observation, session modification, week restructuring, professional referral.
+### Overtraining prevention on several indicators
+Leo never relies on a single metric. He cross-references volume trend, how fast volume rises, rest days, subjective fatigue, recurring body signals and plan adherence. The response is graduated: observation, session change, week restructuring, referral to a professional.
 
-### Biomechanical shoe wear analysis
-Not just mileage tracking. Leo inspects 6 wear zones (outsole, lateral midsole, medial midsole, upper, heel, insole) with visual scoring. Wear patterns reveal biomechanical signals — pronounced medial wear suggests overpronation, which feeds back into body signal tracking.
+### Safety first
+Medical and age guards run before any plan is built, and a return-to-run protocol takes over after an injury or an illness.
+
+### Running, trail and triathlon
+Running comes first, on road and trail. When the goal asks for it, Leo also builds triathlon, duathlon, aquabike and swimrun plans: he sizes the plan on the legs of the race, writes bike sessions (in watts when your FTP is known, by heart rate and effort otherwise) and swim sessions (from your critical swim speed once tested), places brick sessions, and counts one training load across the three sports. He does not project an overall multi-leg finish time.
 
 ### Race preparation with web search
-Say "I'm doing the UTMB CCC" and Leo searches the web for real race data: date, distance, elevation, terrain, participants, GPX file. No manual entry. Leo then analyzes the GPX profile and predicts your finish time using multiple models (VDOT, Riegel, Cameron, Tanda).
+Say "I'm doing the UTMB CCC" and Leo finds the real race data: date, distance, elevation, terrain, GPX course. He analyzes the profile against your training and estimates your finish time with several models (a physiological endurance index, Riegel, Cameron, Tanda), trail-adjusted for elevation.
 
 ### Race-time estimates without a race
-Leo continuously estimates your race times across distances from training data alone — no recent race required. Estimates are VDOT-anchored, trail-adjusted for elevation, and tracked over time so you can see your fitness trend.
+Leo keeps estimating your race times across distances from training data alone, and tracks them over time so you can see your fitness trend.
 
-### Sports nutrition guidance
-Evidence-based race fueling adapted to your weight, duration, elevation, and gut tolerance. IOC/ISSN guidelines. Recovery nutrition timing and carb periodization. Per-session nutrition plans included.
+### Sports nutrition
+Evidence-based race fueling adapted to your weight, duration, elevation and gut tolerance, following IOC/ISSN guidelines, plus recovery nutrition timing and carbohydrate periodization.
 
-### Open scientific knowledge base
-250+ peer-reviewed papers across 13 categories (training methods, physiology, running form and biomechanics, injury prevention, nutrition, recovery, sleep, strength training, mental performance, race strategy, environmental factors, and trail-specific training) with hybrid semantic search (BM25 + pgvector). Try it free, no account, at [coachleo.ai/lab](https://coachleo.ai/lab) — ask any running science question and get strictly cited answers.
+### A scientific knowledge base, graded by level of evidence
+425 documents (consensus statements, meta-analyses, systematic reviews, controlled trials, cohort studies) across 14 domains: training methodology, running form and biomechanics, injury prevention, medical safety, nutrition, mental performance, physiology, runner populations, cross-training, sleep and recovery, environmental factors, load management, trail running and multisport. Each document carries its level of evidence and status, and search ranks a recent, better-supported recommendation above an older or weaker one. New documents are added weekly, after a human check of the consensus, and only from legal open-access texts.
+
+Try it free, with no account, at [leotraining.app/lab](https://leotraining.app/lab): ask any running science question and get strictly cited answers.
 
 ### Persistent coaching memory
-Leo searches past history before advising. He references specific conversations: "Last week you reported calf tightness and your ACWR was 1.4 — volume is up 30%, let's be cautious." After 3 months, Leo has a coaching dossier no new app can replicate.
+Leo searches past history before advising and references specific conversations: "Last week you mentioned calf tightness and your volume is up 30% — let's be careful." After three months, Leo holds a coaching record no new app can replicate.
 
-### VO2max and fitness predictions
-VO2max cross-validated from multiple scientific methods (ACSM, Jack Daniels VDOT, HR-Pace regression) with confidence intervals. Pace and HR training zones derived from your physiology, with cycling power zones when an FTP is set.
+### Shoe wear analysis
+Not just mileage. Leo inspects six wear zones (outsole, lateral midsole, medial midsole, upper, heel, insole). Wear patterns reveal biomechanical signals, which feed back into body-signal tracking.
 
-### Running character system
-9 animal archetypes (Wolf, Mountain Goat, Turtle, Phoenix, Hawk, Bear, Fox, Cheetah, Otter) computed from real training dimensions — not a personality quiz. Calculated from your data. Evolves through 3 stages. Your character shapes how Leo coaches you.
+### VO2max and training zones
+VO2max cross-validated from several methods with confidence intervals; pace and heart-rate zones derived from your physiology, with cycling power zones when an FTP is set.
 
-### Cross-training as strategic lever
-Cycling, swimming, hiking, skiing — each session gets a specific role: recovery, aerobic development, muscular reinforcement, or injury prevention. Integrated into weekly training load.
+### Running characters
+Nine animal archetypes (Wolf, Mountain Goat, Turtle, Phoenix, Hawk, Bear, Fox, Cheetah, Otter) computed from nine real training dimensions — not a personality quiz. They evolve through three stages and shape how Leo talks to you.
+
+### Cross-training with a purpose
+Cycling, swimming, hiking, skiing: each session gets a role (recovery, aerobic development, muscular reinforcement, injury prevention) and counts in your weekly load.
 
 ---
 
 ## Connect your data
 
-Coach Leo is built to reduce single-source dependence. All sources connect from one unified hub at [coachleo.ai/connect](https://coachleo.ai/connect).
+All sources connect from one hub in the app.
 
 | Source | Status | What it does |
 |--------|--------|--------------|
-| **Strava** | Live | Primary, read-only sync — activities arrive in real time via webhooks. |
-| **Suunto** | Live | Read your watch activities — and push structured sessions back to the watch via SuuntoPlus Guides. |
-| **Polar** | Live | Read your activities via Polar AccessLink (read-only). |
-| **Apple Health / Health Connect** | Live | Import workout history through the native iOS and Android apps to complement your main source. |
-| **Garmin · Coros · .fit** | Coming soon | More watch ecosystems and file import. |
+| **Strava** | Live | Read-only sync, activities arrive in real time via webhooks. |
+| **Suunto** | Live | Reads your watch activities, and pushes structured sessions back to the watch via SuuntoPlus Guides. |
+| **Polar** | Live | Reads your activities via Polar AccessLink (read-only). |
+| **COROS** | Live | Reads your activities and their laps, with six months of history on first connection. |
+| **Garmin** | Live | Reads your Garmin Connect activities. |
+| **Apple Health / Health Connect** | Live | Imports workout history through the native iOS and Android apps. |
 
 ---
 
@@ -97,63 +108,59 @@ Coach Leo is built to reduce single-source dependence. All sources connect from 
 
 | Channel | Description |
 |---------|-------------|
-| **Web app** | Full chat interface with training dashboard, character visualization, race countdown, and performance metrics at [coachleo.ai](https://coachleo.ai) |
-| **Telegram** | Message Leo directly for quick coaching on the go. Same memory, same tools, same coach. |
-| **ChatGPT, Claude, Mistral** | Connect Leo as an MCP server. Your favorite AI assistant becomes your running coach with full access to your data. |
-| **iOS & Android** | Native apps on the [App Store](https://apps.apple.com/fr/app/coach-leo/id6776711556) and [Google Play](https://play.google.com/store/apps/details?id=ai.coachleo.app) — device health import and push notifications. |
+| **iOS & Android** | Native apps on the [App Store](https://apps.apple.com/app/id6776711556) and [Google Play](https://play.google.com/store/apps/details?id=ai.coachleo.app), with push notifications and health-data import. |
+| **Web app** | Chat, training dashboard, character, race countdown and performance metrics at [leotraining.app](https://leotraining.app). Installable as a PWA. |
+| **Telegram** | Message Leo from your everyday messaging app. Same memory, same tools, same coach. |
+| **ChatGPT, Claude, Mistral** | Connect Leo through MCP and your assistant gets full access to your training. Leo is listed in the [official ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6a50c0e094c88191ac7b55aec73bd267?q=coach+Leo). |
 
 ---
 
-## Community
+## Community: the Arena
 
-Train alongside runners who share your training DNA.
+- **Season 02, "The Ekiden Road"** — seven stages across a Japan of legend, run as one collective relay: every session a runner logs moves the road forward.
+- **Solo quests** — personal challenges tied to your training dimensions and your character.
+- **Social feed** — built on the grammar of process, not chrono-chasing.
 
-- **Packs** — Your character determines your pack. Join runners worldwide who share your training DNA, or create an elective pack with an invite code (public or private).
-- **Solo quests** — Personal challenges tied to your training dimensions and your character.
-- **Pack battles** — Weekly and seasonal competitions between packs.
-- **Expeditions** — Run together across iconic routes worldwide. Every kilometer counts toward the collective journey.
-- **Social feed** — A feed built on the grammar of process, not chrono-chasing — celebrate the work, not just the times.
-
----
-
-## Activity tracking
-
-Coach Leo syncs **all your activities** — running is the primary coaching focus (road, trail, track), but every other sport you log (cycling, swimming, CrossFit, hiking, skiing, etc.) is tracked with a specific role to give the coach a complete picture of your training load and recovery needs.
+The Arena is not a competition: no ranking, nobody sees what you missed, and the community crosses each stage together.
 
 ---
 
 ## Pricing
 
-- **Free plan** — start with no card: a personalized starter plan, your running character, and community access.
-- **Founding member**: $9.99/month (limited spots, locked for life — regular price is $12.99/month)
-- **Quarterly**: $26.99 every 3 months
-- **Annual**: $79.99/year (≈ $6.67/month)
-- Paid unlocks the full adaptive coach: plans that adapt to your data, unlimited chat, premium analysis, and the MCP server.
+One subscription with all the coaching included. The amount is the same in USD, EUR, GBP and CHF.
 
-> On iOS, subscriptions are handled through Apple In-App Purchase; web and Android use Stripe with a self-service portal.
+- **Monthly**: 9.99 per month (founding-member rate; standard rate 12.99)
+- **Quarterly**: 26.99 per quarter (8.99 per month)
+- **Yearly**: 79.99 per year (6.67 per month)
+
+Every new subscription starts with **7 free days**: a card is required, nothing is charged before day seven, and cancelling takes one tap. The 7 free days are granted once per account; a subscription that starts without them is covered by a 14-day money-back guarantee. Creating an account, connecting a source and the first conversation with Leo cost nothing.
+
+> On iOS, subscriptions go through Apple In-App Purchase; web and Android use Stripe with a self-service portal.
 
 ---
 
-## MCP Server (for developers)
+## MCP server (for developers)
 
-Coach Leo also works as a **hosted remote MCP server** — no installation required. Connect it to any MCP-compatible client (ChatGPT, Claude Desktop, Cursor, Windsurf, and more).
+Leo Training is a **hosted remote MCP server** — nothing to install. Connect it to any MCP-compatible client (ChatGPT, Claude, Mistral, Cursor, Windsurf and more).
 
-> Connecting the Coach Leo MCP is reserved for subscribers (like a Strava-grade integration). Existing tokens keep working; a new connection prompts you to subscribe.
+Connecting is open to any signed-in runner. A new account is offered the 7-day trial on the authorization page, once, when it links the assistant; after that the conversation never stops to ask for payment, and no purchase link is ever sent inside the assistant.
 
 ### Quick setup
 
 1. Open your MCP client's settings
-2. Add a new remote server: `https://mcp.coachleo.ai/mcp`
-3. Authenticate with your Coach Leo account
-4. Start chatting — the coaching tools are ready
+2. Add a remote server: `https://mcp.leotraining.app/mcp`
+3. Sign in with your Leo Training account and approve the connection
+4. Start talking — the coaching tools are ready
+
+Step-by-step guides: [ChatGPT](https://leotraining.app/connect-chatgpt) · [Claude](https://leotraining.app/connect-claude) (custom connector, works on every plan) · [other clients](https://leotraining.app/docs)
 
 ### JSON config
 
 ```json
 {
   "mcpServers": {
-    "coach-leo": {
-      "url": "https://mcp.coachleo.ai/mcp"
+    "leo-training": {
+      "url": "https://mcp.leotraining.app/mcp"
     }
   }
 }
@@ -163,41 +170,43 @@ Coach Leo also works as a **hosted remote MCP server** — no installation requi
 
 | Tool | Description |
 |------|-------------|
-| `get_coaching_briefing` | Complete coaching context: profile, recent activities, training load, alerts, readiness, character status. |
-| `athlete` | Runner profile and running character management. Body metrics, preferences, character recalculation. |
-| `activity` | Query and annotate synced activities. Filter by date, sport, impact. Record feedback. |
-| `training` | Create and manage personalized training plans. Modify sessions, track adherence. |
-| `body_signals` | Log body observations, record physical setbacks, daily readiness check-ins. |
-| `shoes` | Track shoe collection, wear inspections across 6 zones, mileage stats, and retirement. |
-| `race` | Full race lifecycle: discovery via web search, registration, preparation, results, post-race analysis. |
-| `race_performance` | Race-time estimates and VO2max across distances from training data — trail-adjusted, tracked over time. |
-| `knowledge` | Hybrid semantic + full-text search across 250+ peer-reviewed papers. |
-| `memory` | Persistent memory across sessions. Logs decisions, prevents contradictory advice. |
-| `get_skill_workflow` | Loads a predefined coaching workflow that chains tools for a complex scenario. |
+| `get_coaching_briefing` | Full coaching context: profile, recent activities, training load, alerts, readiness, character. |
+| `athlete` | Runner profile and character: body metrics, preferences, character recalculation. |
+| `activity` | Query and annotate synced activities, record feedback. |
+| `training` | Training plans and sessions: create, modify, track adherence. |
+| `create_my_plan` | Builds a training plan from a short brief (goal, race, date); the server sizes it from the runner's real history. |
+| `register_plan` | Imports the plan a runner already follows (own plan, club coach) so Leo can track and adapt it. |
+| `body_signals` | Body observations, setbacks and daily readiness check-ins. |
+| `shoes` | Shoe collection, six-zone wear inspections, mileage and retirement. |
+| `race` | Full race lifecycle: discovery via web search, registration, preparation, results, debrief. |
+| `race_performance` | Race-time estimates and VO2max from training data, trail-adjusted, tracked over time. |
+| `knowledge` | Hybrid semantic and full-text search across the 425-document knowledge base. |
+| `memory` | Coaching memory across sessions: decisions, context, consistency. |
+| `get_skill_workflow` | Loads a coaching workflow that chains tools for a complex scenario. |
+
+Clients that support MCP Apps also get visual cards: today's home view, plan week and block, session analysis, target race, race projection and training journal.
 
 ### Coaching workflows
 
-Predefined workflows that chain tools together for complex scenarios:
-
-- **Onboarding** — Data-first setup: Leo deduces your patterns before asking anything
-- **Post-activity analysis** — Automated debrief with shoe deduction and sensation logging
-- **Adherence & feeling check** — Quick readiness and plan-adherence pulse
-- **Body signal analysis** — Injury risk assessment backed by knowledge base citations
-- **Overtraining monitoring** — Multi-indicator load analysis with graduated alerts
-- **Weekly review** — Training summary with character recalculation and plan adjustments
-- **Adaptive plan creation** — Plans from real paces with constraint validation
-- **Race planning** — Web search for race data, GPX analysis, taper protocol
-- **Post-race debrief** — Result analysis and lessons for the next block
-- **Deep research** — Knowledge base enrichment from web search
-- **Shoe wear assessment** — 6-zone inspection with biomechanical pattern detection
-- **Character reveal** — Running character assignment ceremony
-- **Arena** — Packs, quests, and expeditions
+- **Onboarding** — data first: Leo deduces your patterns before asking anything
+- **Post-activity analysis** — debrief with shoe deduction and sensation logging
+- **Adherence & feeling check** — quick readiness and adherence pulse
+- **Body signal analysis** — injury-risk assessment backed by cited sources
+- **Overtraining monitor** — multi-indicator load analysis with graduated alerts
+- **Weekly review** — training summary, character update, plan adjustments
+- **Adaptive training plan** — plans from real paces with constraint validation
+- **Race planning** — race data from the web, GPX analysis, taper
+- **Post-race debrief** and **post-race recovery** — result analysis and a safe return to training
+- **Deep research** — knowledge-base search on a specific question
+- **Shoe wear analysis** — six-zone inspection with biomechanical patterns
+- **Character reveal** — running character assignment
+- **Arena** — quests and the collective season
 
 ### Authentication
 
-Full OAuth 2.1 implementation:
+Full OAuth 2.1:
 
-- Discovery: `/.well-known/oauth-authorization-server`
+- Discovery: `https://mcp.leotraining.app/.well-known/oauth-authorization-server`
 - Dynamic Client Registration (DCR)
 - PKCE with S256
 - Token refresh and revocation
@@ -208,23 +217,25 @@ Full OAuth 2.1 implementation:
 
 - Hosted in **Finland** (Hetzner, EU)
 - HTTPS/TLS encryption
-- Strava data is **read-only**
-- Strict user data isolation
+- Training sources are read-only (except sessions you choose to push to your watch)
+- Strict per-user data isolation
 - GDPR compliant — export and deletion on request
-- No data used for AI model training
+- Your data is never used to train AI models
+
+[Privacy policy](https://leotraining.app/privacy) · [Terms](https://leotraining.app/terms) · [Refund policy](https://leotraining.app/refund)
 
 ---
 
 ## Links
 
-- [iOS — App Store](https://apps.apple.com/fr/app/coach-leo/id6776711556)
+- [Website](https://leotraining.app)
+- [iOS — App Store](https://apps.apple.com/app/id6776711556)
 - [Android — Google Play](https://play.google.com/store/apps/details?id=ai.coachleo.app)
-- [Website](https://coachleo.ai)
-- [About](https://coachleo.ai/en/about)
-- [Lab — free running science Q&A](https://coachleo.ai/lab)
-- [MCP Documentation](https://coachleo.ai/en/docs)
+- [About](https://leotraining.app/about)
+- [Lab — free running science Q&A](https://leotraining.app/lab)
+- [MCP documentation](https://leotraining.app/docs)
 - [Smithery](https://smithery.ai/servers/coachleo/running-coach)
-- Contact: contact@coachleo.ai
+- Contact: contact@leotraining.app
 
 ---
 

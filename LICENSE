@@ -1,8 +1,8 @@
-Copyright (c) 2026 Coach Leo. All rights reserved.
+Copyright (c) 2026 Leo Training. All rights reserved.
 
-This repository documents Coach Leo, a commercial product operated at
-https://coachleo.ai. It is published for reference, evaluation and
-integration purposes only.
+This repository documents Leo Training (formerly Coach Leo), a commercial
+product operated at https://leotraining.app. It is published for reference,
+evaluation and integration purposes only.
 
 No licence is granted to copy, modify, distribute, sublicense, or create
 derivative works from the contents of this repository, in whole or in
@@ -11,12 +11,12 @@ part, whether for commercial or non-commercial purposes.
 Two things this does NOT restrict, because they are the point of
 publishing it:
 
-  1. Connecting to the Coach Leo MCP server at https://mcp.coachleo.ai/mcp
-     from any MCP-compatible client, under the Terms of Service published
-     at https://coachleo.ai/terms.
+  1. Connecting to the Leo Training MCP server at
+     https://mcp.leotraining.app/mcp from any MCP-compatible client, under
+     the Terms of Service published at https://leotraining.app/terms.
   2. Quoting or linking to this repository, including by search engines,
      AI assistants and MCP directories.
 
-"Coach Leo" and the Coach Leo marks are the property of their owner.
+"Leo Training" and the Leo Training marks are the property of their owner.
 
-For any other use, ask first: contact@coachleo.ai
+For any other use, ask first: contact@leotraining.app
