@@ -13,8 +13,7 @@
   <a href="https://leotraining.app">Website</a> ·
   <a href="https://leotraining.app/about">About</a> ·
   <a href="https://leotraining.app/lab">Lab (free science Q&A)</a> ·
-  <a href="https://leotraining.app/docs">MCP documentation</a> ·
-  <a href="https://smithery.ai/servers/coachleo/running-coach">Smithery</a>
+  <a href="https://leotraining.app/docs">MCP documentation</a>
 </p>
 
 > **Coach Leo is now Leo Training** (since 9 October 2026): same product, same team, same accounts. Leo is still the name of the coach. `coachleo.ai` and `mcp.coachleo.ai` keep working during the transition, but new integrations should use `leotraining.app` and `mcp.leotraining.app`.
@@ -239,7 +238,6 @@ Full OAuth 2.1:
 - [About](https://leotraining.app/about)
 - [Lab — free running science Q&A](https://leotraining.app/lab)
 - [MCP documentation](https://leotraining.app/docs)
-- [Smithery](https://smithery.ai/servers/coachleo/running-coach)
 - Contact: contact@leotraining.app
 
 ---
