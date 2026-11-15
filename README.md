@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Leo, your coach for running, trail and triathlon. He reads your real training from Strava, Suunto, Polar, COROS, Garmin, Apple Health or Health Connect, builds your plan from what you actually ran, and adapts it every day to how you actually feel.</strong><br/>
-  On iOS, Android, the web and Telegram, and inside ChatGPT, Claude and Mistral through MCP. Every recommendation is grounded in a knowledge base of 425 sports-science documents graded by level of evidence, across 14 domains.
+  On iOS, Android, the web and Telegram, and inside ChatGPT, Claude and Mistral through MCP, in English, French, German and Spanish. Every recommendation is grounded in a knowledge base of 425 sports-science documents graded by level of evidence, across 14 domains.
 </p>
 
 <p align="center">
@@ -82,7 +82,7 @@ Not just mileage. Leo inspects six wear zones (outsole, lateral midsole, medial 
 VO2max cross-validated from several methods with confidence intervals; pace and heart-rate zones derived from your physiology, with cycling power zones when an FTP is set.
 
 ### Running characters
-Nine animal archetypes (Wolf, Mountain Goat, Turtle, Phoenix, Hawk, Bear, Fox, Cheetah, Otter) computed from nine real training dimensions — not a personality quiz. They evolve through three stages and shape how Leo talks to you.
+Eleven animal archetypes (Wolf, Mountain Goat, Turtle, Phoenix, Hawk, Bear, Fox, Cheetah, Otter, plus Zebra and Alligator for cyclists and multisport athletes) computed from eleven real training dimensions — not a personality quiz. They evolve through three stages and shape how Leo talks to you.
 
 ### Cross-training with a purpose
 Cycling, swimming, hiking, skiing: each session gets a role (recovery, aerobic development, muscular reinforcement, injury prevention) and counts in your weekly load.
@@ -111,17 +111,20 @@ All sources connect from one hub in the app.
 | **iOS & Android** | Native apps on the [App Store](https://apps.apple.com/app/id6776711556) and [Google Play](https://play.google.com/store/apps/details?id=ai.coachleo.app), with push notifications and health-data import. |
 | **Web app** | Chat, training dashboard, character, race countdown and performance metrics at [leotraining.app](https://leotraining.app). Installable as a PWA. |
 | **Telegram** | Message Leo from your everyday messaging app. Same memory, same tools, same coach. |
+| **Four languages** | English, French, German and Spanish. The app opens in your phone's or browser's language, and Leo answers in yours. |
 | **ChatGPT, Claude, Mistral** | Connect Leo through MCP and your assistant gets full access to your training. Leo is listed in the [official ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6a50c0e094c88191ac7b55aec73bd267?q=coach+Leo). |
 
 ---
 
 ## Community: the Arena
 
-- **Season 02, "The Ekiden Road"** — seven stages across a Japan of legend, run as one collective relay: every session a runner logs moves the road forward.
-- **Solo quests** — personal challenges tied to your training dimensions and your character.
-- **Social feed** — built on the grammar of process, not chrono-chasing.
+A league where holding your plan beats mileage, in three parts.
 
-The Arena is not a competition: no ranking, nobody sees what you missed, and the community crosses each stage together.
+- **The League** — every week, each runner is ranked in a group of their league (Bronze, Silver, Gold, Platinum, Diamond). Points come from holding your own plan, not from distance: a runner training for a 5K plays on equal terms with a marathoner. Every Monday, the top five of each group move up a league and the bottom five move down. Shortcuts earn nothing: a session outside the plan, run longer than prescribed or typed in by hand adds no points.
+- **The Route** — one collective road per season, currently "The Inca Messengers": 18,000 km across the Andes to Machu Picchu, in ten stages. Every plan session any runner holds (running, trail, cycling, swimming, strength) moves the whole community forward.
+- **Challenges** — each month, four key sessions of your plan make your challenge of the month, and friends can start a duel, a shared goal or a first-to challenge, counted in held plan sessions, kilometres or elevation.
+
+Race pages bring together the course and its profile, your race-day plan, and the other runners preparing the same event.
 
 ---
 
@@ -136,6 +139,8 @@ One subscription with all the coaching included. The amount is the same in USD, 
 Every new subscription starts with **7 free days**: a card is required, nothing is charged before day seven, and cancelling takes one tap. The 7 free days are granted once per account; a subscription that starts without them is covered by a 14-day money-back guarantee. Creating an account, connecting a source and the first conversation with Leo cost nothing.
 
 > On iOS, subscriptions go through Apple In-App Purchase; web and Android use Stripe with a self-service portal.
+
+**Invite a friend**: a subscriber shares their invite link; the friend gets a full month free instead of 7 days, and the subscriber gets a month too once the friend's first payment goes through (up to three a year).
 
 ---
 
@@ -200,7 +205,7 @@ Clients that support MCP Apps also get visual cards: today's home view, plan wee
 - **Deep research** — knowledge-base search on a specific question
 - **Shoe wear analysis** — six-zone inspection with biomechanical patterns
 - **Character reveal** — running character assignment
-- **Arena** — quests and the collective season
+- **Arena** — your League points of the week, the collective Route and your challenges
 
 ### Authentication
 
