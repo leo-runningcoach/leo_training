@@ -5,8 +5,8 @@
 <h1 align="center">Leo Training</h1>
 
 <p align="center">
-  <strong>Leo, your coach for running, trail and triathlon. He reads your real training from Strava, Suunto, Polar, COROS, Garmin, Apple Health or Health Connect, builds your plan from what you actually ran, and adapts it every day to how you actually feel.</strong><br/>
-  On iOS, Android, the web and Telegram, and inside ChatGPT, Claude and Mistral through MCP, in English, French, German and Spanish. Every recommendation is grounded in a knowledge base of 425 sports-science documents graded by level of evidence, across 14 domains.
+  <strong>Leo, your coach for running, trail and triathlon. Talk to him like a real coach: he reads your real training straight from your watch, builds your plan from what you actually ran, and keeps it in step with your runs and how you feel.</strong><br/>
+  Works with Garmin, COROS, Suunto, Polar, Apple Health, Health Connect and Strava. On iOS, Android and the web, and inside ChatGPT, Claude and Mistral through MCP, in English, French, German and Spanish. Every recommendation is grounded in a knowledge base of nearly 500 sports-science documents graded by level of evidence, across 14 domains.
 </p>
 
 <p align="center">
@@ -24,12 +24,14 @@
 
 Leo Training is a full coaching application at [leotraining.app](https://leotraining.app). It connects to your training data, reads your real history (pace, heart rate, elevation, cadence) and uses specialized coaching tools to make decisions, like a coach who has your training diary open in front of them.
 
-Leo is not a chatbot that writes a generic plan from what you type. He deduces your patterns from your data, recalculates your paces every day from your real runs, and adapts the plan through conversation.
+Leo is not a chatbot that writes a generic plan from what you type. He deduces your patterns from your data, recalculates your paces from your real runs, and adapts the plan through conversation.
+
+Leo Training is an independent project, born in the Alps and built by trail runners for their own training before it opened to everyone. It is not tied to any watch brand: you keep your watch, and you stay free to change it.
 
 ### How to get started
 
 1. Create an account at [leotraining.app](https://leotraining.app) or download the app — email, Google, or Sign in with Apple
-2. Connect a training source (Strava, Suunto, Polar, COROS, Garmin, Apple Health or Health Connect)
+2. Connect your watch or health app (Garmin, COROS, Suunto, Polar, Apple Health, Health Connect, or Strava)
 3. Talk to Leo — he already knows your training, and drafts the skeleton of your plan from your real runs before you enter a card
 
 ---
@@ -37,10 +39,10 @@ Leo is not a chatbot that writes a generic plan from what you type. He deduces y
 ## What makes Leo different
 
 ### Data first
-Leo never asks "what's your weekly mileage?" — he already knows. Strava activities arrive in real time via webhooks; the other sources sync automatically. When you open a conversation, Leo has already read your recent activities, your weekly volume and its trend, your rest days, your plan adherence and your target race.
+Leo never asks "what's your weekly mileage?" — he already knows. Your activities sync automatically, whatever your watch. When you open a conversation, Leo has already read your recent activities, your weekly volume and its trend, your rest days, your plan adherence and your target race.
 
-### Paces from your real runs, updated every day
-Easy, tempo, interval and long-run paces are derived from your recent training and recalculated every day — no generic templates, no frozen numbers. Your Zone 2 comes from your own heart-rate and pace distributions.
+### Paces from your real runs
+Easy, tempo, interval and long-run paces are derived from your recent training and move with it: no generic templates, no frozen numbers. Your Zone 2 comes from your own heart-rate and pace distributions.
 
 ### Plans that fit your life
 Hard constraints are enforced, not just noted: "I can only run Tuesday, Thursday and Sunday", "40 km a week maximum", "no intervals". When your schedule changes, Leo restructures the plan through conversation while keeping it coherent with your race.
@@ -67,7 +69,7 @@ Leo keeps estimating your race times across distances from training data alone, 
 Evidence-based race fueling adapted to your weight, duration, elevation and gut tolerance, following IOC/ISSN guidelines, plus recovery nutrition timing and carbohydrate periodization.
 
 ### A scientific knowledge base, graded by level of evidence
-425 documents (consensus statements, meta-analyses, systematic reviews, controlled trials, cohort studies) across 14 domains: training methodology, running form and biomechanics, injury prevention, medical safety, nutrition, mental performance, physiology, runner populations, cross-training, sleep and recovery, environmental factors, load management, trail running and multisport. Each document carries its level of evidence and status, and search ranks a recent, better-supported recommendation above an older or weaker one. New documents are added weekly, after a human check of the consensus, and only from legal open-access texts.
+Nearly 500 documents (consensus statements, meta-analyses, systematic reviews, controlled trials, cohort studies) across 14 domains: training methodology, running form and biomechanics, injury prevention, medical safety, nutrition, mental performance, physiology, runner populations, cross-training, sleep and recovery, environmental factors, load management, trail running and multisport. Each document carries its level of evidence and status, and search ranks a recent, better-supported recommendation above an older or weaker one. New documents are added weekly, after a human check of the consensus, and only from legal open-access texts.
 
 Try it free, with no account, at [leotraining.app/lab](https://leotraining.app/lab): ask any running science question and get strictly cited answers.
 
@@ -94,12 +96,12 @@ All sources connect from one hub in the app.
 
 | Source | Status | What it does |
 |--------|--------|--------------|
-| **Strava** | Live | Read-only sync, activities arrive in real time via webhooks. |
+| **Garmin** | Live | Reads your Garmin Connect activities. |
+| **COROS** | Live | Reads your activities and their laps, with six months of history on first connection. |
 | **Suunto** | Live | Reads your watch activities, and pushes structured sessions back to the watch via SuuntoPlus Guides. |
 | **Polar** | Live | Reads your activities via Polar AccessLink (read-only). |
-| **COROS** | Live | Reads your activities and their laps, with six months of history on first connection. |
-| **Garmin** | Live | Reads your Garmin Connect activities. |
 | **Apple Health / Health Connect** | Live | Imports workout history through the native iOS and Android apps. |
+| **Strava** | Live | Read-only sync, for devices that only sync there. |
 
 ---
 
@@ -109,7 +111,6 @@ All sources connect from one hub in the app.
 |---------|-------------|
 | **iOS & Android** | Native apps on the [App Store](https://apps.apple.com/app/id6776711556) and [Google Play](https://play.google.com/store/apps/details?id=ai.coachleo.app), with push notifications and health-data import. |
 | **Web app** | Chat, training dashboard, character, race countdown and performance metrics at [leotraining.app](https://leotraining.app). Installable as a PWA. |
-| **Telegram** | Message Leo from your everyday messaging app. Same memory, same tools, same coach. |
 | **Four languages** | English, French, German and Spanish. The app opens in your phone's or browser's language, and Leo answers in yours. |
 | **ChatGPT, Claude, Mistral** | Connect Leo through MCP and your assistant gets full access to your training. Leo is listed in the [official ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6a50c0e094c88191ac7b55aec73bd267?q=coach+Leo). |
 
@@ -184,7 +185,7 @@ Step-by-step guides: [ChatGPT](https://leotraining.app/connect-chatgpt) · [Clau
 | `shoes` | Shoe collection, six-zone wear inspections, mileage and retirement. |
 | `race` | Full race lifecycle: discovery via web search, registration, preparation, results, debrief. |
 | `race_performance` | Race-time estimates and VO2max from training data, trail-adjusted, tracked over time. |
-| `knowledge` | Hybrid semantic and full-text search across the 425-document knowledge base. |
+| `knowledge` | Hybrid semantic and full-text search across the knowledge base of nearly 500 documents. |
 | `memory` | Coaching memory across sessions: decisions, context, consistency. |
 | `get_skill_workflow` | Loads a coaching workflow that chains tools for a complex scenario. |
 
